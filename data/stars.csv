@@ -1,0 +1,27 @@
+constellation_kr,constellation_en,star_name,ra_h,ra_m,ra_s,dec_sign,dec_d,dec_m,dec_s,mag
+양자리,Aries,Hamal,2,7,10.4,+,23,27,45,2.00
+양자리,Aries,Sheratan,1,54,38.4,+,20,48,29,2.64
+황소자리,Taurus,Aldebaran,4,35,55.2,+,16,30,33,0.85
+황소자리,Taurus,Elnath,5,26,17.5,+,28,36,27,1.65
+쌍둥이자리,Gemini,Castor,7,34,36.0,+,31,53,18,1.58
+쌍둥이자리,Gemini,Pollux,7,45,18.9,+,28,1,34,1.14
+게자리,Cancer,Altarf,8,16,30.9,+,9,11,8,3.53
+게자리,Cancer,Asellus Australis,8,43,17.4,+,18,9,15,3.94
+사자자리,Leo,Regulus,10,8,22.3,+,11,58,2,1.35
+사자자리,Leo,Denebola,11,49,3.6,+,14,34,19,2.14
+처녀자리,Virgo,Spica,13,25,11.6,-,11,9,41,0.97
+처녀자리,Virgo,Vindemiatrix,13,2,10.6,+,10,57,32,2.85
+천칭자리,Libra,Zubenelgenubi,14,50,52.7,-,16,2,30,2.75
+천칭자리,Libra,Zubeneschamali,15,17,0.4,-,9,22,58,2.61
+전갈자리,Scorpius,Antares,16,29,24.5,-,26,25,55,0.96
+전갈자리,Scorpius,Shaula,17,33,36.5,-,37,6,14,1.62
+궁수자리,Sagittarius,Kaus Australis,18,24,10.3,-,34,23,5,1.85
+궁수자리,Sagittarius,Nunki,18,55,15.9,-,26,17,49,2.05
+염소자리,Capricornus,Deneb Algedi,21,47,2.4,-,16,7,38,2.87
+염소자리,Capricornus,Dabih,20,21,0.7,-,14,46,53,3.05
+물병자리,Aquarius,Sadalsuud,21,31,33.5,-,5,34,16,2.87
+물병자리,Aquarius,Sadalmelik,22,5,47.0,-,0,19,11,2.95
+물고기자리,Pisces,Alrescha,2,2,2.8,+,2,45,50,3.79
+물고기자리,Pisces,Eta Piscium,1,31,28.9,+,15,20,45,3.62
+뱀주인자리,Ophiuchus,Rasalhague,17,34,56.1,+,12,33,36,2.08
+뱀주인자리,Ophiuchus,Sabik,17,10,22.7,-,15,43,30,2.43
